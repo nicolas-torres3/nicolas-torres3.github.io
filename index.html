@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nicolás Torres — Desarrollador Full-Stack | Analista Programador</title>
+  <meta name="description"
+    content="Portafolio de Nicolás Torres, Analista Programador y Desarrollador Full-Stack (Python/Django + React) con formación en Seguridad en Redes. Disponible para proyectos freelance." />
+  <meta name="author" content="Nicolás Torres Trujillo" />
+  <meta name="theme-color" content="#0d0d12" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nicolás Torres — Desarrollador Full-Stack" />
+  <meta property="og:description"
+    content="Aplicaciones web full-stack, frontend moderno y código pensado desde la seguridad. Disponible para proyectos freelance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CL" />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Nicolás Torres — Desarrollador Full-Stack" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nicolás Torres — Desarrollador Full-Stack" />
+  <meta name="twitter:description"
+    content="Aplicaciones web full-stack, frontend moderno y código pensado desde la seguridad." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d0d12'/><text x='50' y='68' font-size='58' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%238b5cff'>N</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- analytics -->
+  <!--
+  <script defer data-domain="tudominio.com" src="https://plausible.io/js/script.js"></script>
+  -->
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="brand">nicolas.torres<span class="brand__dot">.</span><span class="cursor">_</span></a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#inicio"><span class="nav__hash">//</span> inicio</a>
+        <a href="#expertise"><span class="nav__hash">//</span> expertise</a>
+        <a href="#proyectos"><span class="nav__hash">//</span> proyectos</a>
+        <a href="#experiencia"><span class="nav__hash">//</span> experiencia</a>
+        <a href="#contacto"><span class="nav__hash">//</span> contacto</a>
+      </nav>
+
+      <button class="nav__burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- hero -->
+  <section class="hero" id="inicio" data-cells>
+    <div class="hero__glow"></div>
+    <div class="hero__code" aria-hidden="true">
+      <pre>
+&lt;meta charset="utf-8"&gt;
+const dev = {
+  nombre: "Nicolás Torres",
+  rol: "Full-Stack",
+  stack: ["Python", "Django", "React", "Node"],
+  seguridad: true,
+  disponible: true
+};
+// listo para construir tu próximo proyecto
+console.log("¡Hola, mundo!");
+      </pre>
+    </div>
+
+    <div class="container hero__inner">
+      <p class="hero__eyebrow">Analista Programador · Antofagasta, Chile</p>
+      <h1 class="hero__title">NICOLÁS<br />TORRES</h1>
+      <p class="hero__tag">DESARROLLADOR FULL-STACK · FRONTEND &amp; SEGURIDAD EN REDES</p>
+      <p class="hero__typed"><span class="hero__prompt">$</span> <span id="typed"></span><span class="cursor">_</span>
+      </p>
+
+      <div class="hero__cta">
+        <a href="#proyectos" class="btn btn--primary">Ver proyectos <span aria-hidden="true">→</span></a>
+        <a href="#contacto" class="btn btn--ghost">Contáctame</a>
+      </div>
+    </div>
+
+    <a href="#expertise" class="hero__scroll" aria-label="Bajar">
+      <span class="hero__scroll-mouse">
+        <span class="hero__scroll-wheel"></span>
+      </span>
+      <span class="hero__scroll-label">scroll</span>
+      <span class="hero__scroll-arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </span>
+    </a>
+  </section>
+
+  <!-- formación -->
+  <section class="brands">
+    <div class="container">
+      <p class="brands__label">Formado &amp; certificado en</p>
+      <div class="brands__row">
+        <span class="brands__item">INACAP</span>
+        <span class="brands__sep">/</span>
+        <span class="brands__item">Talento Digital</span>
+        <span class="brands__sep">/</span>
+        <span class="brands__item">Bootcamp Full-Stack JS</span>
+        <span class="brands__sep">/</span>
+        <span class="brands__item">Seguridad en Redes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- expertise -->
+  <section class="section" id="expertise">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">01</span>
+        <h2 class="section__title">Mi <span class="grad">Expertise</span></h2>
+        <p class="section__sub">Construyo aplicaciones funcionales, escalables y centradas en el usuario — convencido de
+          que la seguridad y el buen desarrollo van de la mano.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__tag">&lt;h3&gt;</div>
+          <div class="card__icon">{ }</div>
+          <h3 class="card__title">Desarrollo<br />Full-Stack</h3>
+          <p class="card__text">Aplicaciones web completas de extremo a extremo: backend con Python, Django y Node.js,
+            APIs REST y bases de datos relacionales y NoSQL.</p>
+          <div class="card__tag card__tag--end">&lt;/h3&gt;</div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__tag">&lt;h3&gt;</div>
+          <div class="card__icon">&lt;/&gt;</div>
+          <h3 class="card__title">Frontend<br />React, JS</h3>
+          <p class="card__text">Interfaces dinámicas y responsivas con React, JavaScript ES6+, HTML5 y CSS3. Pasión por
+            la UI/UX y por el detalle que se siente.</p>
+          <div class="card__tag card__tag--end">&lt;/h3&gt;</div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__tag">&lt;h3&gt;</div>
+          <div class="card__icon">⛨</div>
+          <h3 class="card__title">Seguridad<br />en Redes</h3>
+          <p class="card__text">Código robusto desde la base: modelos OSI/TCP-IP, firewalls, segmentación, control de
+            acceso, cifrado y análisis de vulnerabilidades.</p>
+          <div class="card__tag card__tag--end">&lt;/h3&gt;</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- proyectos -->
+  <section class="section section--alt" id="proyectos">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Mis <span class="grad">Proyectos</span></h2>
+        <p class="section__sub">Aplicaciones reales que he construido de extremo a extremo. Cada una con su caso, su
+          stack y el código abierto en GitHub.</p>
+      </div>
+
+      <div class="filters reveal">
+        <button class="filter is-active" type="button" data-filter="all">Todos</button>
+        <button class="filter" type="button" data-filter="fullstack">Full-Stack</button>
+        <button class="filter" type="button" data-filter="ia">Bots &amp; IA</button>
+        <button class="filter" type="button" data-filter="landing">Landing Pages</button>
+      </div>
+
+      <div class="grid" id="projectGrid">
+        <article class="project reveal" data-cat="fullstack">
+          <div class="project__media project__media--violet">
+            <button class="project__open" type="button" data-project="tienda-pyme" aria-label="Ver detalle de Tienda Pyme"><span class="project__open-hint">Ver proyecto →</span></button>
+            <div class="mock mock--shop" aria-hidden="true">
+              <div class="mock__bar">
+                <span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__dot"></span>
+                <span class="mock__url">tienda-pyme.app</span>
+                <span class="mock__cart">🛒<i>3</i></span>
+              </div>
+              <div class="mock__shop">
+                <div class="mock__prod"><span class="mock__thumb"></span><span class="mock__price">$12.990</span></div>
+                <div class="mock__prod"><span class="mock__thumb"></span><span class="mock__price">$8.500</span></div>
+                <div class="mock__prod"><span class="mock__thumb"></span><span class="mock__price">$24.990</span></div>
+                <div class="mock__prod"><span class="mock__thumb"></span><span class="mock__price">$5.990</span></div>
+              </div>
+            </div>
+            <span class="project__lang">TypeScript</span>
+          </div>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">Tienda Pyme</h3>
+              <span class="project__cat">E-commerce Full-Stack</span>
+            </div>
+            <p class="project__desc">E-commerce completo para pymes: catálogo, carrito y checkout con pagos reales.
+              API REST en Django + frontend React e integración de Stripe.</p>
+            <div class="project__tags"><span>Django REST</span><span>React</span><span>TypeScript</span><span>Stripe</span></div>
+            <div class="project__links">
+              <a href="https://github.com/nicolas-torres3/tienda-pyme" target="_blank" rel="noopener noreferrer" class="project__link">
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                Código
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="ia">
+          <div class="project__media project__media--green">
+            <button class="project__open" type="button" data-project="reservas-bot" aria-label="Ver detalle de Reservas Bot"><span class="project__open-hint">Ver proyecto →</span></button>
+            <div class="mock mock--chat" aria-hidden="true">
+              <div class="mock__chat-head">
+                <span class="mock__avatar">💬</span>
+                <span class="mock__chat-name">Reservas Bot<i>en línea</i></span>
+              </div>
+              <div class="mock__msgs">
+                <span class="mock__msg mock__msg--in">Hola, ¿tienen hora el viernes? 💇</span>
+                <span class="mock__msg mock__msg--out">¡Sí! Te ofrezco este horario:</span>
+                <span class="mock__chip">Vie · 18:30 ✓</span>
+                <span class="mock__typing"><i></i><i></i><i></i></span>
+              </div>
+            </div>
+            <span class="project__lang">JavaScript</span>
+          </div>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">Reservas Bot</h3>
+              <span class="project__cat">Bot de WhatsApp con IA</span>
+            </div>
+            <p class="project__desc">Asistente de WhatsApp con IA (Gemini) que gestiona reservas de forma
+              conversacional, con un panel web en tiempo real para ver y administrar las citas.</p>
+            <div class="project__tags"><span>Node.js</span><span>WhatsApp</span><span>Gemini IA</span><span>Tiempo real</span></div>
+            <div class="project__links">
+              <a href="https://github.com/nicolas-torres3/reservas-bot" target="_blank" rel="noopener noreferrer" class="project__link">
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                Código
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-cat="landing">
+          <div class="project__media project__media--amber">
+            <button class="project__open" type="button" data-project="ts-transporte" aria-label="Ver detalle de T&amp;S Transporte"><span class="project__open-hint">Ver proyecto →</span></button>
+            <div class="mock mock--landing" aria-hidden="true">
+              <div class="mock__bar">
+                <span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__dot"></span>
+                <span class="mock__logo">T&amp;S</span>
+                <span class="mock__nav"><i></i><i></i><i></i></span>
+              </div>
+              <div class="mock__hero">
+                <span class="mock__van">🚐</span>
+                <span class="mock__line mock__line--lg"></span>
+                <span class="mock__line mock__line--sm"></span>
+                <span class="mock__btn">Cotizar →</span>
+              </div>
+            </div>
+            <span class="project__lang">HTML</span>
+          </div>
+          <div class="project__body">
+            <div class="project__top">
+              <h3 class="project__title">T&amp;S Transporte</h3>
+              <span class="project__cat">Landing Corporativa</span>
+            </div>
+            <p class="project__desc">Landing corporativa para una empresa de transporte de personal: diseño oscuro
+              premium, showroom de flota y contacto directo por WhatsApp y correo.</p>
+            <div class="project__tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span></div>
+            <div class="project__links">
+              <a href="https://github.com/nicolas-torres3/landing-ts-transporte" target="_blank" rel="noopener noreferrer" class="project__link">
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                Código
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--cta reveal" data-cat="all">
+          <div class="project__body project__body--center">
+            <div class="project__plus">+</div>
+            <h3 class="project__title">¿Tu proyecto aquí?</h3>
+            <p class="project__cat">Hablemos de tu idea</p>
+            <a href="#contacto" class="btn btn--primary btn--sm">Empezar</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="projects__more reveal">
+        <a href="https://github.com/nicolas-torres3" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true" style="margin-right:8px"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          Ver todos mis repositorios en GitHub
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- experiencia -->
+  <section class="section" id="experiencia">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">03</span>
+        <h2 class="section__title">Experiencia &amp; <span class="grad">Formación</span></h2>
+        <p class="section__sub">Trayectoria académica y práctica construyendo software y redes.</p>
+      </div>
+
+      <div class="accordion reveal">
+        <div class="acc__item">
+          <button class="acc__head" type="button" aria-expanded="false">
+            <span class="acc__role">Bootcamp Seguridad en Redes — Talento Digital</span>
+            <span class="acc__meta"><span class="acc__date">2025</span><span class="acc__plus">+</span></span>
+          </button>
+          <div class="acc__panel">
+            <ul>
+              <li>Diseño y construcción de redes desde cero aplicando modelos OSI y TCP/IP.</li>
+              <li>Configuración de firewalls y reglas de filtrado de tráfico para proteger perímetros.</li>
+              <li>Detección y análisis de vulnerabilidades con herramientas de monitoreo y escaneo.</li>
+              <li>Buenas prácticas: segmentación de redes, control de acceso y cifrado.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="acc__item">
+          <button class="acc__head" type="button" aria-expanded="false">
+            <span class="acc__role">Proyecto Full-Stack — React + Django · Talento Digital</span>
+            <span class="acc__meta"><span class="acc__date">Sep–Dic 2024</span><span class="acc__plus">+</span></span>
+          </button>
+          <div class="acc__panel">
+            <ul>
+              <li>Aplicación web completa: frontend en React + backend Django REST Framework.</li>
+              <li>Diseño e implementación de base de datos relacional en PostgreSQL.</li>
+              <li>Autenticación JWT y consumo de APIs REST.</li>
+              <li>Trabajo colaborativo bajo metodología Scrum con sprints semanales.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="acc__item">
+          <button class="acc__head" type="button" aria-expanded="false">
+            <span class="acc__role">Proyectos Académicos — INACAP Antofagasta</span>
+            <span class="acc__meta"><span class="acc__date">2022–2025</span><span class="acc__plus">+</span></span>
+          </button>
+          <div class="acc__panel">
+            <ul>
+              <li>Sistemas web con Python/Django y bases de datos MySQL / SQL Server.</li>
+              <li>Interfaces dinámicas con React y JavaScript.</li>
+              <li>APIs REST y manejo de datos con MongoDB.</li>
+              <li>Análisis y visualización con Power BI y Excel.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- stack -->
+  <section class="section section--alt" id="stack">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__num">04</span>
+        <h2 class="section__title">Stack <span class="grad">Técnico</span></h2>
+      </div>
+
+      <div class="stack reveal">
+        <div class="stack__group">
+          <h4 class="stack__cat">// Frontend</h4>
+          <div class="stack__tags"><span>React</span><span>JavaScript ES6+</span><span>HTML5</span><span>CSS3</span>
+          </div>
+        </div>
+        <div class="stack__group">
+          <h4 class="stack__cat">// Backend</h4>
+          <div class="stack__tags"><span>Python</span><span>Django</span><span>Node.js</span><span>REST APIs</span>
+          </div>
+        </div>
+        <div class="stack__group">
+          <h4 class="stack__cat">// Bases de datos</h4>
+          <div class="stack__tags"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>SQL Server</span>
+          </div>
+        </div>
+        <div class="stack__group">
+          <h4 class="stack__cat">// DevOps &amp; Cloud</h4>
+          <div class="stack__tags"><span>Git</span><span>GitHub</span><span>Linux</span><span>AWS (básico)</span></div>
+        </div>
+        <div class="stack__group">
+          <h4 class="stack__cat">// BI &amp; Análisis</h4>
+          <div class="stack__tags"><span>Power BI</span><span>Excel</span></div>
+        </div>
+        <div class="stack__group">
+          <h4 class="stack__cat">// Metodologías &amp; Idiomas</h4>
+          <div class="stack__tags"><span>Scrum</span><span>Kanban</span><span>Español nativo</span><span>Inglés
+              B1</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contacto -->
+  <section class="section contact" id="contacto" data-cells>
+    <div class="container contact__inner">
+      <div class="contact__left reveal">
+        <span class="section__num">05</span>
+        <h2 class="section__title">Disponible para<br /><span class="grad">proyectos freelance</span></h2>
+        <p class="section__sub">¿Tienes una idea, un sistema que mejorar o una web que construir? Cuéntame qué necesitas
+          y te respondo pronto.</p>
+        <a href="mailto:nicolasnyt22@gmail.com" class="contact__mail">nicolasnyt22@gmail.com</a>
+        <a href="https://github.com/nicolas-torres3" target="_blank" rel="noopener noreferrer" class="contact__social">
+          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          github.com/nicolas-torres3
+        </a>
+      </div>
+
+      <form class="contact__form reveal" id="contactForm" action="https://formsubmit.co/nicolasnyt22@gmail.com"
+        method="POST" novalidate>
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portafolio" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_next" value="gracias.html" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+        <label class="field">
+          <span>Nombre <em>*</em></span>
+          <input type="text" name="nombre" required placeholder="Tu nombre" autocomplete="name" />
+        </label>
+        <label class="field">
+          <span>Email <em>*</em></span>
+          <input type="email" name="email" required placeholder="tucorreo@ejemplo.com" autocomplete="email" />
+        </label>
+        <label class="field">
+          <span>Mensaje <em>*</em></span>
+          <textarea name="mensaje" rows="4" required placeholder="Cuéntame sobre tu proyecto..."></textarea>
+        </label>
+
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn--primary btn--full" id="formSubmit">
+          <span class="btn__spinner" aria-hidden="true"></span>
+          <span class="btn__label">Enviar mensaje <span aria-hidden="true">→</span></span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="brand">nicolas.torres<span class="brand__dot">.</span></span>
+      <p class="footer__copy">© <span id="year"></span> <span class="grad">Nicolás Torres Trujillo</span>
+        | Antofagasta 🇨🇱</p>
+      <a href="#inicio" class="footer__top" aria-label="Volver arriba">↑</a>
+    </div>
+  </footer>
+
+  <!-- modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" data-close aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal__media" id="modalMedia">
+        <div class="modal__browser">
+          <div class="modal__bbar">
+            <span class="modal__bdot"></span><span class="modal__bdot"></span><span class="modal__bdot"></span>
+            <span class="modal__burl" id="modalUrl"></span>
+            <span class="modal__bhint">scroll ↓</span>
+          </div>
+          <div class="modal__scroll" id="modalScroll">
+            <img id="modalImg" src="" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="modal__body">
+        <span class="modal__cat" id="modalCat"></span>
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <p class="modal__desc" id="modalDesc"></p>
+        <h4 class="modal__sub">// Qué incluye</h4>
+        <ul class="modal__features" id="modalFeatures"></ul>
+        <h4 class="modal__sub">// Stack</h4>
+        <div class="modal__tags" id="modalTags"></div>
+        <div class="modal__links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
